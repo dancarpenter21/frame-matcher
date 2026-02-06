@@ -134,3 +134,14 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.env
+
+# Project specific
+server/uploads/
+server/static/uploads/
